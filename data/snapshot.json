@@ -1,8 +1,8 @@
 {
   "public_schema_version": 1,
   "demo": false,
-  "updated_at": "2026-12-25T10:40:26+00:00",
-  "succeeded_at": "2026-12-25T10:40:26+00:00",
+  "updated_at": "2026-12-25T17:51:58+00:00",
+  "succeeded_at": "2026-12-25T17:51:58+00:00",
   "collection_interval_hours": 6,
   "records": [
     {
@@ -48,7 +48,7 @@
       "published_at": null,
       "deadline": null,
       "discovered_at": "2026-11-02T20:50:40+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -224,7 +224,7 @@
       "published_at": null,
       "deadline": null,
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -296,7 +296,7 @@
       "published_at": null,
       "deadline": null,
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -377,7 +377,7 @@
       "published_at": null,
       "deadline": null,
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -471,7 +471,7 @@
       "published_at": null,
       "deadline": null,
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -566,7 +566,7 @@
       "published_at": null,
       "deadline": null,
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -730,7 +730,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -805,7 +805,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -880,7 +880,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -955,7 +955,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -1030,7 +1030,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -1105,7 +1105,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -1180,7 +1180,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -1255,7 +1255,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -1330,7 +1330,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -1405,7 +1405,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -1480,7 +1480,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -1555,7 +1555,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -1630,7 +1630,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -1705,7 +1705,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -1780,7 +1780,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -1855,7 +1855,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -1930,7 +1930,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -2005,7 +2005,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -2080,7 +2080,7 @@
       "published_at": null,
       "deadline": "2026-11-01T21:29:31.224Z",
       "discovered_at": "2026-11-02T22:02:01+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:02:01+00:00",
       "links": {
@@ -2181,7 +2181,7 @@
       "published_at": null,
       "deadline": null,
       "discovered_at": "2026-11-02T22:10:18+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -2249,7 +2249,7 @@
       "published_at": null,
       "deadline": null,
       "discovered_at": "2026-11-02T22:50:12+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -2325,7 +2325,7 @@
       "published_at": null,
       "deadline": null,
       "discovered_at": "2026-11-02T22:50:12+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": "2026-11-02T22:50:12+00:00",
       "links": {
@@ -2494,7 +2494,7 @@
       "published_at": null,
       "deadline": null,
       "discovered_at": "2026-11-06T19:25:43+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -2567,7 +2567,7 @@
       "published_at": null,
       "deadline": null,
       "discovered_at": "2026-11-06T19:25:43+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -2902,7 +2902,7 @@
       "published_at": null,
       "deadline": null,
       "discovered_at": "2026-11-06T19:25:43+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -3682,7 +3682,7 @@
       "published_at": "2026-12-22T13:44:43+03:00",
       "deadline": null,
       "discovered_at": "2026-11-26T21:38:11+00:00",
-      "verified_at": "2026-12-24T13:58:24+00:00",
+      "verified_at": "2026-12-25T17:50:52+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -4130,7 +4130,7 @@
       "published_at": "2026-12-23T16:48:28+03:00",
       "deadline": null,
       "discovered_at": "2026-11-26T21:38:11+00:00",
-      "verified_at": "2026-12-24T13:59:42+00:00",
+      "verified_at": "2026-12-25T17:51:40+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -4287,7 +4287,7 @@
       "published_at": "2026-12-07T11:21:24+03:00",
       "deadline": null,
       "discovered_at": "2026-11-26T21:38:11+00:00",
-      "verified_at": "2026-12-24T13:59:02+00:00",
+      "verified_at": "2026-12-25T17:50:01+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -4378,7 +4378,7 @@
       "published_at": "2026-12-21T17:02:22+03:00",
       "deadline": null,
       "discovered_at": "2026-11-26T21:38:11+00:00",
-      "verified_at": "2026-12-24T13:58:51+00:00",
+      "verified_at": "2026-12-25T17:51:10+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -5440,7 +5440,7 @@
       "published_at": null,
       "deadline": null,
       "discovered_at": "2026-11-26T21:38:11+00:00",
-      "verified_at": "2026-12-25T10:40:26+00:00",
+      "verified_at": "2026-12-25T17:51:58+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -5524,7 +5524,7 @@
       "published_at": "2026-11-27T18:57:47+03:00",
       "deadline": null,
       "discovered_at": "2026-11-27T21:22:30+00:00",
-      "verified_at": "2026-12-24T13:59:52+00:00",
+      "verified_at": "2026-12-25T17:51:43+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -5699,7 +5699,7 @@
       "published_at": "2026-12-15T11:01:08+03:00",
       "deadline": null,
       "discovered_at": "2026-11-27T21:22:30+00:00",
-      "verified_at": "2026-12-24T13:57:42+00:00",
+      "verified_at": "2026-12-25T17:50:44+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -5787,7 +5787,7 @@
       "published_at": "2026-12-15T17:36:47+03:00",
       "deadline": null,
       "discovered_at": "2026-11-29T20:37:02+00:00",
-      "verified_at": "2026-12-24T13:58:06+00:00",
+      "verified_at": "2026-12-25T17:50:07+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -6135,7 +6135,7 @@
       "published_at": "2026-11-30T17:26:52+03:00",
       "deadline": null,
       "discovered_at": "2026-12-01T02:09:55+00:00",
-      "verified_at": "2026-12-24T13:59:04+00:00",
+      "verified_at": "2026-12-25T17:49:49+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -6216,7 +6216,7 @@
       "published_at": "2026-11-30T14:33:38+03:00",
       "deadline": null,
       "discovered_at": "2026-12-01T02:09:55+00:00",
-      "verified_at": "2026-12-24T13:58:22+00:00",
+      "verified_at": "2026-12-25T17:50:21+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -6480,7 +6480,7 @@
       "published_at": "2026-12-01T16:35:06+03:00",
       "deadline": null,
       "discovered_at": "2026-12-02T02:37:01+00:00",
-      "verified_at": "2026-12-24T13:58:35+00:00",
+      "verified_at": "2026-12-25T17:51:19+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -6561,7 +6561,7 @@
       "published_at": "2026-11-30T14:33:38+03:00",
       "deadline": null,
       "discovered_at": "2026-12-02T02:37:01+00:00",
-      "verified_at": "2026-12-24T13:57:51+00:00",
+      "verified_at": "2026-12-25T17:51:04+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -6824,7 +6824,7 @@
       "published_at": "2026-12-02T10:42:48+03:00",
       "deadline": null,
       "discovered_at": "2026-12-03T07:27:41+00:00",
-      "verified_at": "2026-12-24T13:59:58+00:00",
+      "verified_at": "2026-12-25T17:51:45+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -6913,7 +6913,7 @@
       "published_at": "2026-12-24T11:50:15+03:00",
       "deadline": null,
       "discovered_at": "2026-12-04T08:01:30+00:00",
-      "verified_at": "2026-12-24T13:59:18+00:00",
+      "verified_at": "2026-12-25T17:51:27+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -7000,7 +7000,7 @@
       "published_at": "2026-12-03T11:10:42+03:00",
       "deadline": null,
       "discovered_at": "2026-12-04T08:01:30+00:00",
-      "verified_at": "2026-12-24T13:57:58+00:00",
+      "verified_at": "2026-12-25T17:50:54+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -7354,7 +7354,7 @@
       "published_at": "2026-12-08T14:05:01+03:00",
       "deadline": null,
       "discovered_at": "2026-12-08T18:33:23+00:00",
-      "verified_at": "2026-12-24T13:58:13+00:00",
+      "verified_at": "2026-12-25T17:51:38+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -7427,7 +7427,7 @@
       "published_at": "2026-12-08T11:29:55+03:00",
       "deadline": null,
       "discovered_at": "2026-12-08T18:33:23+00:00",
-      "verified_at": "2026-12-24T13:58:53+00:00",
+      "verified_at": "2026-12-25T17:51:13+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -7508,7 +7508,7 @@
       "published_at": "2026-12-08T11:00:08+03:00",
       "deadline": null,
       "discovered_at": "2026-12-08T18:33:23+00:00",
-      "verified_at": "2026-12-24T14:00:04+00:00",
+      "verified_at": "2026-12-25T17:51:48+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -7594,7 +7594,7 @@
       "published_at": "2026-12-09T15:26:21+03:00",
       "deadline": null,
       "discovered_at": "2026-12-10T03:07:24+00:00",
-      "verified_at": "2026-12-24T14:00:17+00:00",
+      "verified_at": "2026-12-25T17:51:50+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -7680,7 +7680,7 @@
       "published_at": "2026-12-09T15:26:21+03:00",
       "deadline": null,
       "discovered_at": "2026-12-10T03:07:24+00:00",
-      "verified_at": "2026-12-24T14:00:23+00:00",
+      "verified_at": "2026-12-25T17:51:52+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -7766,7 +7766,7 @@
       "published_at": "2026-12-09T15:26:21+03:00",
       "deadline": null,
       "discovered_at": "2026-12-10T03:07:24+00:00",
-      "verified_at": "2026-12-24T14:00:28+00:00",
+      "verified_at": "2026-12-25T17:51:53+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -7857,7 +7857,7 @@
       "published_at": "2026-12-09T11:30:27+03:00",
       "deadline": null,
       "discovered_at": "2026-12-10T03:07:24+00:00",
-      "verified_at": "2026-12-24T14:00:32+00:00",
+      "verified_at": "2026-12-25T17:51:54+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -7948,7 +7948,7 @@
       "published_at": "2026-12-11T15:16:25+03:00",
       "deadline": null,
       "discovered_at": "2026-12-11T15:12:21+00:00",
-      "verified_at": "2026-12-24T13:59:16+00:00",
+      "verified_at": "2026-12-25T17:51:21+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -8038,7 +8038,7 @@
       "published_at": "2026-12-16T13:28:24+03:00",
       "deadline": null,
       "discovered_at": "2026-12-16T21:09:16+00:00",
-      "verified_at": "2026-12-24T13:59:39+00:00",
+      "verified_at": "2026-12-25T17:50:32+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -8194,7 +8194,7 @@
       "published_at": "2026-12-17T18:00:32+03:00",
       "deadline": null,
       "discovered_at": "2026-12-17T22:10:51+00:00",
-      "verified_at": "2026-12-24T13:58:10+00:00",
+      "verified_at": "2026-12-25T17:50:42+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -8361,7 +8361,7 @@
       "published_at": "2026-12-18T11:10:36+03:00",
       "deadline": null,
       "discovered_at": "2026-12-18T12:50:49+00:00",
-      "verified_at": "2026-12-24T14:00:39+00:00",
+      "verified_at": "2026-12-25T17:51:56+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -8442,7 +8442,7 @@
       "published_at": "2026-12-23T14:32:48+03:00",
       "deadline": null,
       "discovered_at": "2026-12-21T15:28:33+00:00",
-      "verified_at": "2026-12-24T13:57:39+00:00",
+      "verified_at": "2026-12-25T17:50:05+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -8524,7 +8524,7 @@
       "published_at": "2026-12-23T15:57:06+03:00",
       "deadline": null,
       "discovered_at": "2026-12-23T13:54:27+00:00",
-      "verified_at": "2026-12-24T13:58:48+00:00",
+      "verified_at": "2026-12-25T17:51:30+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -10017,7 +10017,7 @@
       "published_at": "2026-12-24T15:12:37+03:00",
       "deadline": null,
       "discovered_at": "2026-12-23T16:22:23+00:00",
-      "verified_at": "2026-12-24T13:57:35+00:00",
+      "verified_at": "2026-12-25T17:49:55+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -10089,7 +10089,7 @@
       "published_at": "2026-12-24T10:49:50+03:00",
       "deadline": null,
       "discovered_at": "2026-12-23T16:22:23+00:00",
-      "verified_at": "2026-12-24T13:57:54+00:00",
+      "verified_at": "2026-12-25T17:50:18+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -10369,7 +10369,7 @@
       "published_at": "2026-12-24T16:10:44+03:00",
       "deadline": null,
       "discovered_at": "2026-12-23T16:22:23+00:00",
-      "verified_at": "2026-12-24T13:59:07+00:00",
+      "verified_at": "2026-12-25T17:51:34+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -11454,7 +11454,7 @@
       "published_at": "2026-12-24T10:59:40+03:00",
       "deadline": null,
       "discovered_at": "2026-12-23T16:22:23+00:00",
-      "verified_at": "2026-12-24T13:59:28+00:00",
+      "verified_at": "2026-12-25T17:50:25+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -11825,10 +11825,10 @@
       "minimum_hours_per_week": null,
       "hours_per_week": null,
       "opening_date": null,
-      "published_at": "2026-12-22T18:50:12+03:00",
+      "published_at": "2026-12-25T18:50:12+03:00",
       "deadline": null,
       "discovered_at": "2026-12-23T16:22:23+00:00",
-      "verified_at": "2026-12-25T10:37:27+00:00",
+      "verified_at": "2026-12-25T17:50:11+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -13481,7 +13481,7 @@
       "published_at": "2026-12-24T14:28:32+03:00",
       "deadline": null,
       "discovered_at": "2026-12-24T13:56:00+00:00",
-      "verified_at": "2026-12-24T13:57:47+00:00",
+      "verified_at": "2026-12-25T17:49:59+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -13559,7 +13559,7 @@
       "published_at": "2026-12-24T16:00:40+03:00",
       "deadline": null,
       "discovered_at": "2026-12-24T13:56:00+00:00",
-      "verified_at": "2026-12-24T13:58:01+00:00",
+      "verified_at": "2026-12-25T17:50:37+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -13627,7 +13627,7 @@
       "study_year": null,
       "experience": "От 1 года до 3 лет",
       "experience_level": "REQUIRED",
-      "work_format": "На месте работодателя, Удалённо, Гибрид",
+      "work_format": "На месте работодателя",
       "locations": [
         "Томск"
       ],
@@ -13639,7 +13639,7 @@
       "published_at": "2026-12-24T11:17:02+03:00",
       "deadline": null,
       "discovered_at": "2026-12-24T13:56:00+00:00",
-      "verified_at": "2026-12-24T13:59:00+00:00",
+      "verified_at": "2026-12-25T17:51:02+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -13659,6 +13659,15 @@
           "confirmed": true,
           "fields": [],
           "verification_event": null
+        },
+        {
+          "kind": "UPDATED",
+          "at": "2026-12-25T17:48:16+00:00",
+          "confirmed": true,
+          "fields": [
+            "work_format"
+          ],
+          "verification_event": null
         }
       ],
       "cycles": [],
@@ -13666,8 +13675,8 @@
         "label": "NO_MATCH",
         "score": 0,
         "reasons": [
-          "Доступна удалённая работа",
           "Источник требует опыт; см. исходные требования",
+          "Регион вне Москвы; удалённая работа не подтверждена",
           "Полная занятость или нагрузка выше 30 ч/нед: совмещение затруднено"
         ]
       }
@@ -13714,7 +13723,7 @@
       "published_at": "2026-12-24T13:16:24+03:00",
       "deadline": null,
       "discovered_at": "2026-12-24T13:56:00+00:00",
-      "verified_at": "2026-12-24T13:59:27+00:00",
+      "verified_at": "2026-12-25T17:50:47+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -13791,7 +13800,7 @@
       "published_at": "2026-12-24T10:29:15+03:00",
       "deadline": null,
       "discovered_at": "2026-12-24T13:56:00+00:00",
-      "verified_at": "2026-12-24T14:00:12+00:00",
+      "verified_at": "2026-12-25T17:50:57+00:00",
       "official_closed_at": null,
       "closed_observed_at": null,
       "links": {
@@ -13883,6 +13892,150 @@
         {
           "kind": "NEW",
           "at": "2026-12-25T10:35:07+00:00",
+          "confirmed": true,
+          "fields": [],
+          "verification_event": null
+        }
+      ],
+      "cycles": [],
+      "fit": {
+        "label": "NO_MATCH",
+        "score": 25,
+        "reasons": [
+          "Источник явно указывает: опыт не требуется",
+          "Местоположение: Москва",
+          "Полная занятость или нагрузка выше 30 ч/нед: совмещение затруднено",
+          "Направление требует уточнения"
+        ]
+      }
+    },
+    {
+      "id": "3eeec574a95414ac409c31a7",
+      "record_type": "VACANCY",
+      "company": "Компания",
+      "title": "Консультант по ИБ (junior)",
+      "program": null,
+      "directions": [
+        "Other"
+      ],
+      "status": "OPEN",
+      "archive_reason": null,
+      "summary": "Департамент кибербезопасности приглашает консультанта методологии и практик управления кибербезопасностью на внешние проекты компании «Инфосекьюрити» (Infosecurity) — это российская компания, специализирующаяся на информационной безопасности (ИБ). С 2018 года она входит в группу компаний Softline. Вакансия младшего консультанта является стартовой позицией для профессионального и карьерного роста в информационной безопасности по направлению консалтинга / аудита / менеджмента. Вакансия предполагает наличие минимального опыта в ИБ либо отсутствие такового при условии наличия профильного образования. Мы предлагаем: ☑️ посмотреть, как устроена изнутри безопасность больших и маленьких компаний; ☑️ поработать в одной команде с признанными экспертами в ИБ; ☑️ познакомиться с общепринятыми международными стандартами и фреймворками в области ИБ, не ограничиваясь только лишь регуляторными требованиями; ☑️ проявить себя в проектах с крупнейшими представителями из самых разных отраслей (ядерная энергетика, ИТ-компании, производство, облачные провайдеры, разработчики ПО и пр.); ☑️ научиться обеспечивать защиту с минимальными затратами, и посмотреть, как можно быть уязвимыми даже с многомиллионны",
+      "responsibilities": [],
+      "requirements": [],
+      "study_year": null,
+      "experience": "Нет опыта",
+      "experience_level": "REQUIRED",
+      "work_format": "На месте работодателя, Удалённо, Гибрид",
+      "locations": [
+        "Москва"
+      ],
+      "employment": "Полная",
+      "schedule": "5/2",
+      "minimum_hours_per_week": null,
+      "hours_per_week": null,
+      "opening_date": null,
+      "published_at": "2026-12-25T15:19:16+03:00",
+      "deadline": null,
+      "discovered_at": "2026-12-25T17:48:16+00:00",
+      "verified_at": "2026-12-25T17:50:10+00:00",
+      "official_closed_at": null,
+      "closed_observed_at": null,
+      "links": {
+        "source": "https://hh.ru/vacancy/141102683",
+        "apply": null,
+        "status": "https://api.hh.ru/vacancies/141102683",
+        "deadline": null
+      },
+      "source_ids": [
+        "6667bdd47b8020da40bb5e08"
+      ],
+      "related_ids": [],
+      "timeline": [
+        {
+          "kind": "NEW",
+          "at": "2026-12-25T17:48:16+00:00",
+          "confirmed": true,
+          "fields": [],
+          "verification_event": null
+        }
+      ],
+      "cycles": [],
+      "fit": {
+        "label": "NO_MATCH",
+        "score": 0,
+        "reasons": [
+          "Доступна удалённая работа",
+          "Источник требует опыт; см. исходные требования",
+          "Полная занятость или нагрузка выше 30 ч/нед: совмещение затруднено",
+          "Направление требует уточнения"
+        ]
+      }
+    },
+    {
+      "id": "6f1b33bcfb9fe9361e5979ea",
+      "record_type": "VACANCY",
+      "company": "Компания",
+      "title": "Менеджер по техническому обеспечению ИТ-ИБ-сервисов",
+      "program": null,
+      "directions": [
+        "Other"
+      ],
+      "status": "OPEN",
+      "archive_reason": null,
+      "summary": "ООО «РТ-ИНФОРМ» - аккредитованная IT-компания, инфраструктурное, 100% дочернее Общество Госкорпорации «Ростех», занимается внедрением и развитием систем, направленных на формирование единого цифрового пространства ОПК. Обязанности: Подбор и комплектация ИТ-активов для реализации сервисных договоров технической поддержки, обслуживания инфраструктуры, внедрения ИТ-и ИБ-решений. Управление и проектирование сервисов и решений для новых потребностей сервиса для заказчиков. Планирование потребностей (сбор заявок от сервисных подразделений и руководителей проектов, анализ планов внедрения и обслуживания, расчёт потребности в оборудовании, лицензиях, материалах и услугах) Работа с поставщиками (подбор поставщиков, запрос КП, контроль надёжности поставщиков). Подготовка закупок. Управление поставками и логистикой. Управление складом и сервисным резервом (ведение ИТ-активов). Управление лицензиями и подписками. Контроль бюджета и себестоимости. Требования: Высшее образование (желательно техническое). Знание законов и иных нормативных правовых актов РФ, регулирующих отношения, связанные с защитой информации ограниченного доступа (не относящейся к гостайне), руководящих документов ФСТЭК России",
+      "responsibilities": [
+        "Подбор и комплектация ИТ-активов для реализации сервисных договоров технической поддержки, обслуживания инфраструктуры, внедрения ИТ-и ИБ-решений.",
+        "Управление и проектирование сервисов и решений для новых потребностей сервиса для заказчиков.",
+        "Планирование потребностей (сбор заявок от сервисных подразделений и руководителей проектов, анализ планов внедрения и обслуживания, расчёт потребности в оборудовании, лицензиях, материалах и услугах)",
+        "Работа с поставщиками (подбор поставщиков, запрос КП, контроль надёжности поставщиков).",
+        "Подготовка закупок.",
+        "Управление поставками и логистикой.",
+        "Управление складом и сервисным резервом (ведение ИТ-активов).",
+        "Управление лицензиями и подписками."
+      ],
+      "requirements": [
+        "Высшее образование (желательно техническое).",
+        "Знание законов и иных нормативных правовых актов РФ, регулирующих отношения, связанные с защитой информации ограниченного доступа (не относящейся к гостайне), руководящих документов ФСТЭК России, ФСБ России.",
+        "Знания основ и принципов обеспечения ИБ, методов и средств защиты информации.",
+        "Знание основ менеджмента.",
+        "Навыки делового этикета и взаимодействия с заказчиком.",
+        "Знание постпродажного сопровождения услуг и сервисов.",
+        "Навыки работы со службой технической поддержки/в службе технической поддержке.",
+        "Опыт ресурсного обеспечения сервисных договоров."
+      ],
+      "study_year": null,
+      "experience": "Нет опыта",
+      "experience_level": "NOT_REQUIRED",
+      "work_format": "На месте работодателя",
+      "locations": [
+        "Москва"
+      ],
+      "employment": "Полная",
+      "schedule": "5/2",
+      "minimum_hours_per_week": null,
+      "hours_per_week": null,
+      "opening_date": null,
+      "published_at": "2026-12-25T15:54:28+03:00",
+      "deadline": null,
+      "discovered_at": "2026-12-25T17:48:16+00:00",
+      "verified_at": "2026-12-25T17:50:23+00:00",
+      "official_closed_at": null,
+      "closed_observed_at": null,
+      "links": {
+        "source": "https://hh.ru/vacancy/141103367",
+        "apply": null,
+        "status": "https://api.hh.ru/vacancies/141103367",
+        "deadline": null
+      },
+      "source_ids": [
+        "6667bdd47b8020da40bb5e08"
+      ],
+      "related_ids": [],
+      "timeline": [
+        {
+          "kind": "NEW",
+          "at": "2026-12-25T17:48:16+00:00",
           "confirmed": true,
           "fields": [],
           "verification_event": null
@@ -14007,9 +14160,11 @@
     "eb39f3df0eaa48117bf6aa90",
     "a429476063741be1b752db05",
     "d0cb155a8e68f1dcb83c6b19",
-    "00938798e22af536b9dc8285"
+    "00938798e22af536b9dc8285",
+    "3eeec574a95414ac409c31a7",
+    "6f1b33bcfb9fe9361e5979ea"
   ],
-  "verification_as_of": "2026-12-25T10:40:55+00:00",
+  "verification_as_of": "2026-12-25T17:52:24+00:00",
   "publications": [
     {
       "id": "9a1fcef924019eb7953e4475",
@@ -14018,7 +14173,7 @@
       "url": "https://team.rt-solar.ru/internships/solar-lab/solar-cyber-dive/",
       "published_at": null,
       "discovered_at": "2026-11-02T22:50:12+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "ANNOUNCEMENT",
       "registration_url": null,
@@ -14036,7 +14191,7 @@
       "url": "https://form-pt-start.ptsecurity.com/internships/2026",
       "published_at": null,
       "discovered_at": "2026-11-02T22:50:12+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "OPEN_CONFIRMED",
       "registration_url": "https://form-pt-start.ptsecurity.com/internships/2026",
@@ -14054,7 +14209,7 @@
       "url": "https://form-pt-start.ptsecurity.com/internships/internship-with-education",
       "published_at": null,
       "discovered_at": "2026-11-02T22:50:12+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "CLOSED_CONFIRMED",
       "registration_url": null,
@@ -14072,7 +14227,7 @@
       "url": "https://team.rt-solar.ru/internships/solar-start/inzhener-ib-na-proekty-integracii/",
       "published_at": null,
       "discovered_at": "2026-11-02T22:50:12+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "ANNOUNCEMENT",
       "registration_url": null,
@@ -14090,7 +14245,7 @@
       "url": "https://team.rt-solar.ru/internships/solar-start/",
       "published_at": null,
       "discovered_at": "2026-11-02T22:50:12+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "ANNOUNCEMENT",
       "registration_url": null,
@@ -14108,7 +14263,7 @@
       "url": "https://team.rt-solar.ru/internships/solar-lab/summ3r-0f-h4ck/",
       "published_at": null,
       "discovered_at": "2026-11-02T22:50:12+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "ANNOUNCEMENT",
       "registration_url": null,
@@ -14144,7 +14299,7 @@
       "url": "https://yandex.ru/yaintern/security",
       "published_at": null,
       "discovered_at": "2026-11-02T22:50:12+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "CLOSED_CONFIRMED",
       "registration_url": null,
@@ -14162,7 +14317,7 @@
       "url": "https://yandex.ru/yaintern/soc-2024-2",
       "published_at": null,
       "discovered_at": "2026-11-02T22:50:12+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "CLOSED_CONFIRMED",
       "registration_url": null,
@@ -14180,7 +14335,7 @@
       "url": "https://yandex.ru/yaintern/cloud_security",
       "published_at": null,
       "discovered_at": "2026-11-02T22:50:12+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "CLOSED_CONFIRMED",
       "registration_url": null,
@@ -14198,7 +14353,7 @@
       "url": "https://edu-pt.ru/for_students",
       "published_at": null,
       "discovered_at": "2026-11-02T22:50:12+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "UNVERIFIED",
       "registration_url": null,
@@ -14216,7 +14371,7 @@
       "url": "https://safeboard.kaspersky.ru/",
       "published_at": null,
       "discovered_at": "2026-11-02T22:50:12+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "CLOSED_CONFIRMED",
       "registration_url": null,
@@ -14268,7 +14423,7 @@
       "url": "https://ptsecurity.com/about/news/pt-is-launching-a-new-recruitment-drive-for-the-pt-start-internship-program-with-training/",
       "published_at": "2026-08-13",
       "discovered_at": "2026-11-02T22:50:12+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "NEWS",
       "category": "ANNOUNCEMENT",
       "registration_url": null,
@@ -14386,7 +14541,7 @@
       "url": "https://students.usergate.com/",
       "published_at": null,
       "discovered_at": "2026-11-06T19:25:43+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "OPEN_CONFIRMED",
       "registration_url": null,
@@ -14405,7 +14560,7 @@
       "url": "https://career.rvision.ru/",
       "published_at": null,
       "discovered_at": "2026-11-06T19:25:43+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "UNVERIFIED",
       "registration_url": null,
@@ -14423,7 +14578,7 @@
       "url": "https://edu.infosec.ru/",
       "published_at": null,
       "discovered_at": "2026-11-06T19:25:43+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "UNVERIFIED",
       "registration_url": null,
@@ -14441,7 +14596,7 @@
       "url": "https://www.securityvision.ru/about/career/",
       "published_at": null,
       "discovered_at": "2026-11-06T19:25:43+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "UNVERIFIED",
       "registration_url": null,
@@ -14477,7 +14632,7 @@
       "url": "https://www.s-terra.ru/company/rabota-u-nas/Stazhirovkivotdeletestirovaniyaikachestva/",
       "published_at": null,
       "discovered_at": "2026-11-06T19:25:43+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "OPEN_CONFIRMED",
       "registration_url": "https://www.s-terra.ru/company/rabota-u-nas/Stazhirovkivotdeletestirovaniyaikachestva/",
@@ -14513,7 +14668,7 @@
       "url": "https://tssolution.ru/stazhirovka/informacionnaya-bezopasnost",
       "published_at": null,
       "discovered_at": "2026-11-06T19:25:43+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "UNVERIFIED",
       "registration_url": null,
@@ -14603,7 +14758,7 @@
       "url": "https://www.s-terra.ru/company/rabota-u-nas/stazhirovki-integr-resh/",
       "published_at": null,
       "discovered_at": "2026-11-26T21:38:11+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "PROGRAM_PAGE",
       "category": "OPEN_CONFIRMED",
       "registration_url": "https://www.s-terra.ru/company/rabota-u-nas/stazhirovki-integr-resh/",
@@ -14675,7 +14830,7 @@
       "url": "https://bi.zone/news/sovmestno-s-setevoy-akademiey-lanit-rasshiryaem-vozmozhnosti-dlya-obucheniya-spetsialistov/",
       "published_at": "2026-12-22T09:59:00+03:00",
       "discovered_at": "2026-12-22T14:07:27+00:00",
-      "checked_at": "2026-12-25T10:40:26+00:00",
+      "checked_at": "2026-12-25T17:51:58+00:00",
       "content_type": "NEWS",
       "category": "GENERAL_NEWS",
       "registration_url": null,
@@ -14692,8 +14847,8 @@
       "url": "https://team.rt-solar.ru/internships/solar-lab/solar-cyber-dive/",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:32:11+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:45:39+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 1,
       "open_count": 0,
       "publication_count": 1
@@ -14704,8 +14859,8 @@
       "url": "https://pt-start.ru/internships",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:32:17+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:45:54+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 2,
       "open_count": 1,
       "publication_count": 3
@@ -14716,10 +14871,10 @@
       "url": "https://api.hh.ru/vacancies",
       "automatic": true,
       "status": "DEGRADED",
-      "attempted_at": "2026-12-25T10:35:07+00:00",
+      "attempted_at": "2026-12-25T17:48:16+00:00",
       "succeeded_at": null,
-      "record_count": 128,
-      "open_count": 95,
+      "record_count": 130,
+      "open_count": 97,
       "publication_count": 0
     },
     {
@@ -14728,8 +14883,8 @@
       "url": "https://team.rt-solar.ru/internships/solar-start/",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:32:23+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:46:01+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 3,
       "open_count": 0,
       "publication_count": 3
@@ -14752,7 +14907,7 @@
       "url": "https://careers.kaspersky.ru/vacancies",
       "automatic": true,
       "status": "ERROR",
-      "attempted_at": "2026-12-25T10:32:38+00:00",
+      "attempted_at": "2026-12-25T17:46:16+00:00",
       "succeeded_at": "2026-11-11T06:25:22+00:00",
       "record_count": 1,
       "open_count": 0,
@@ -14776,8 +14931,8 @@
       "url": "https://yandex.ru/yaintern/",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:32:43+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:46:23+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 3,
       "open_count": 0,
       "publication_count": 3
@@ -14788,8 +14943,8 @@
       "url": "https://edu-pt.ru/for_students",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:32:50+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:46:30+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 1,
       "open_count": 0,
       "publication_count": 1
@@ -14800,8 +14955,8 @@
       "url": "https://safeboard.kaspersky.ru/",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:32:52+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:46:33+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 19,
       "open_count": 0,
       "publication_count": 1
@@ -14812,10 +14967,10 @@
       "url": "https://internship.vk.company/",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:32:56+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:46:37+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 6,
-      "open_count": 1,
+      "open_count": 0,
       "publication_count": 6
     },
     {
@@ -14824,7 +14979,7 @@
       "url": "https://job.mts.ru/vacancies",
       "automatic": true,
       "status": "ERROR",
-      "attempted_at": "2026-12-25T10:33:05+00:00",
+      "attempted_at": "2026-12-25T17:46:44+00:00",
       "succeeded_at": "2026-12-14T14:12:29+00:00",
       "record_count": 0,
       "open_count": 0,
@@ -14836,8 +14991,8 @@
       "url": "https://team.rt-solar.ru/vacancies/",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:33:39+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:46:48+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 0,
       "open_count": 0,
       "publication_count": 0
@@ -14872,7 +15027,7 @@
       "url": "https://rt-solar.ru/events/news/",
       "automatic": true,
       "status": "ERROR",
-      "attempted_at": "2026-12-25T10:33:51+00:00",
+      "attempted_at": "2026-12-25T17:47:01+00:00",
       "succeeded_at": "2026-12-08T18:33:23+00:00",
       "record_count": 0,
       "open_count": 0,
@@ -14884,8 +15039,8 @@
       "url": "https://ptsecurity.com/about/news/",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:33:57+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:47:07+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 0,
       "open_count": 0,
       "publication_count": 1
@@ -14896,8 +15051,8 @@
       "url": "https://habr.com/ru/rss/companies/pt/articles/",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:34:00+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:47:10+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 0,
       "open_count": 0,
       "publication_count": 0
@@ -14908,8 +15063,8 @@
       "url": "https://habr.com/ru/rss/companies/solarsecurity/articles/",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:34:10+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:47:22+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 0,
       "open_count": 0,
       "publication_count": 2
@@ -14932,8 +15087,8 @@
       "url": "https://bi.zone/news/",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:34:21+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:47:33+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 0,
       "open_count": 0,
       "publication_count": 2
@@ -14944,7 +15099,7 @@
       "url": "https://www.f6.ru/careers/",
       "automatic": true,
       "status": "DEGRADED",
-      "attempted_at": "2026-12-25T10:34:26+00:00",
+      "attempted_at": "2026-12-25T17:47:37+00:00",
       "succeeded_at": null,
       "record_count": 0,
       "open_count": 0,
@@ -14956,7 +15111,7 @@
       "url": "https://www.f6.ru/blog/",
       "automatic": true,
       "status": "ERROR",
-      "attempted_at": "2026-12-25T10:34:28+00:00",
+      "attempted_at": "2026-12-25T17:47:39+00:00",
       "succeeded_at": "2026-11-23T07:42:34+00:00",
       "record_count": 0,
       "open_count": 0,
@@ -14968,8 +15123,8 @@
       "url": "https://students.usergate.com/",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:34:29+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:47:41+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 2,
       "open_count": 2,
       "publication_count": 1
@@ -14980,8 +15135,8 @@
       "url": "https://career.rvision.ru/",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:34:32+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:47:44+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 1,
       "open_count": 0,
       "publication_count": 1
@@ -14992,8 +15147,8 @@
       "url": "https://edu.infosec.ru/",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:34:34+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:47:46+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 1,
       "open_count": 0,
       "publication_count": 1
@@ -15004,7 +15159,7 @@
       "url": "https://www.securityvision.ru/about/career/",
       "automatic": true,
       "status": "DEGRADED",
-      "attempted_at": "2026-12-25T10:34:36+00:00",
+      "attempted_at": "2026-12-25T17:47:48+00:00",
       "succeeded_at": null,
       "record_count": 1,
       "open_count": 0,
@@ -15016,7 +15171,7 @@
       "url": "https://career.ussc.ru/vacancy/",
       "automatic": true,
       "status": "DEGRADED",
-      "attempted_at": "2026-12-25T10:34:39+00:00",
+      "attempted_at": "2026-12-25T17:47:51+00:00",
       "succeeded_at": null,
       "record_count": 1,
       "open_count": 0,
@@ -15028,8 +15183,8 @@
       "url": "https://www.s-terra.ru/company/rabota-u-nas/",
       "automatic": true,
       "status": "WORKING",
-      "attempted_at": "2026-12-25T10:34:41+00:00",
-      "succeeded_at": "2026-12-25T10:40:26+00:00",
+      "attempted_at": "2026-12-25T17:47:53+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 2,
       "open_count": 2,
       "publication_count": 2
@@ -15039,9 +15194,9 @@
       "name": "Официальный источник",
       "url": "https://innostage-group.ru/career/vakancy/",
       "automatic": true,
-      "status": "DEGRADED",
-      "attempted_at": "2026-12-25T10:34:46+00:00",
-      "succeeded_at": "2026-12-24T14:04:08+00:00",
+      "status": "WORKING",
+      "attempted_at": "2026-12-25T17:47:59+00:00",
+      "succeeded_at": "2026-12-25T17:51:58+00:00",
       "record_count": 3,
       "open_count": 0,
       "publication_count": 3
@@ -15052,7 +15207,7 @@
       "url": "https://tssolution.ru/stazhirovka",
       "automatic": true,
       "status": "DEGRADED",
-      "attempted_at": "2026-12-25T10:35:04+00:00",
+      "attempted_at": "2026-12-25T17:48:13+00:00",
       "succeeded_at": null,
       "record_count": 1,
       "open_count": 0,
@@ -15064,7 +15219,7 @@
       "url": "https://career.infotecs.ru/",
       "automatic": true,
       "status": "DEGRADED",
-      "attempted_at": "2026-12-25T10:35:06+00:00",
+      "attempted_at": "2026-12-25T17:48:15+00:00",
       "succeeded_at": "2026-12-23T23:08:47+00:00",
       "record_count": 0,
       "open_count": 0,
