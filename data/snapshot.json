@@ -14675,7 +14675,7 @@
     "ac29467ebbe8c61f2f111529",
     "097f78c129973eefafe83f41"
   ],
-  "verification_as_of": "2026-12-31T11:07:45+00:00",
+  "verification_as_of": "2026-12-31T15:46:08+00:00",
   "publications": [
     {
       "id": "9a1fcef924019eb7953e4475",
@@ -15385,7 +15385,7 @@
       "attempted_at": "2026-12-31T10:57:27+00:00",
       "succeeded_at": null,
       "record_count": 135,
-      "open_count": 91,
+      "open_count": 53,
       "publication_count": 0
     },
     {
